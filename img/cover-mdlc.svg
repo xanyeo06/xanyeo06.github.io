@@ -1,23 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Abstract precision-recall curve for an anomaly detection model">
-  <rect width="1200" height="675" fill="#101012"/>
-  <g stroke="#2a2a2c">
-    <path d="M170 120V540H1050"/>
-    <path d="M170 400H1050" stroke-dasharray="4 6" stroke-opacity="0.5"/>
-    <path d="M500 120V540" stroke-dasharray="4 6" stroke-opacity="0.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" role="img" aria-label="A precision-recall curve for the best of six approaches, with the point at 70 of 95 fraud caught marked">
+  <rect width="800" height="340" fill="#0d0d0e"/>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#5f5b55">
+    <text x="24" y="26">held-out test set</text>
+    <text x="776" y="26" text-anchor="end">284,807 rows · 492 fraud</text>
   </g>
-  <path d="M170 140 C300 170 380 300 520 340 C680 386 820 420 1050 470 L1050 540 L170 540 Z" fill="#c2a878" fill-opacity="0.06"/>
-  <path d="M170 140 C300 170 380 300 520 340 C680 386 820 420 1050 470" fill="none" stroke="#c2a878" stroke-width="2"/>
-  <g fill="#c2a878">
-    <circle cx="330" cy="212" r="5"/>
-    <circle cx="620" cy="360" r="5"/>
+  <g stroke="rgba(235,231,223,0.07)">
+    <path d="M68 44H748"/>
+    <path d="M68 96H748"/>
+    <path d="M68 148H748"/>
+    <path d="M68 200H748"/>
+    <path d="M68 252H748"/>
   </g>
-  <g fill="#86837c" font-family="ui-monospace, monospace" font-size="14" letter-spacing="2">
-    <text x="170" y="586">RECALL</text>
-    <text x="1050" y="586" text-anchor="end">1.0</text>
-    <text x="170" y="100">PRECISION</text>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#4a4640">
+    <text x="56" y="48" text-anchor="end">1.0</text>
+    <text x="56" y="100" text-anchor="end">0.75</text>
+    <text x="56" y="152" text-anchor="end">0.50</text>
+    <text x="56" y="204" text-anchor="end">0.25</text>
+    <text x="56" y="256" text-anchor="end">0</text>
+    <text x="68" y="274">0</text>
+    <text x="238" y="274" text-anchor="middle">0.3</text>
+    <text x="408" y="274" text-anchor="middle">0.6</text>
+    <text x="578" y="274" text-anchor="middle">0.9</text>
+    <text x="748" y="274" text-anchor="middle">1.0</text>
+    <text x="68" y="300">recall</text>
+    <text x="748" y="300" text-anchor="end">precision</text>
   </g>
-  <g font-family="ui-monospace, monospace" font-size="13" letter-spacing="1.5" fill="#5f5d58">
-    <text x="640" y="338">AUTOENCODER V2</text>
-    <text x="640" y="360" fill="#86837c">PR-AUC 0.61</text>
+
+  <path d="M68 96C110 106 150 120 192 144C244 174 292 206 352 232C414 258 490 270 578 276C650 280 700 281 748 282"
+        fill="none" stroke="rgba(235,231,223,0.30)" stroke-width="1.5"/>
+
+  <path d="M68 74C110 84 150 98 192 118C244 144 292 174 352 198C414 222 490 234 578 238C650 242 700 243 748 244"
+        fill="none" stroke="#e0b062" stroke-width="1.75" stroke-linecap="round"/>
+
+  <path d="M408 198V252" stroke="rgba(224,176,98,0.35)" stroke-dasharray="2 3"/>
+  <path d="M408 198H68" stroke="rgba(224,176,98,0.35)" stroke-dasharray="2 3"/>
+  <circle cx="408" cy="198" r="4.5" fill="#0d0d0e" stroke="#e0b062" stroke-width="1.75"/>
+
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10">
+    <text x="736" y="70" text-anchor="end" fill="#ebe7df">70 / 95 caught</text>
+    <text x="736" y="86" text-anchor="end" fill="#5f5b55">best of 6 · Isolation Forest</text>
+    <text x="578" y="226" text-anchor="middle" fill="#8f8a83">labelled baseline</text>
   </g>
 </svg>

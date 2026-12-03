@@ -1,46 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 40 1200 900" role="img" aria-label="Diagram of bank alert emails parsed into a database and shown in a phone app">
-  <rect width="1200" height="1000" fill="#101012"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 40 1200 900" role="img" aria-label="Six bank alert email formats parsed into a transaction table and shown as a month in the Trackr app">
+  <rect width="1200" height="1000" fill="#0d0d0e"/>
 
-  <g stroke="#454440" stroke-width="1" fill="none">
-    <path d="M460 146 L460 230"/>
-    <path d="M460 316 L460 400"/>
-    <path d="M460 486 L460 540 L600 540 L600 580"/>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="12" fill="#5f5b55">
+    <text x="88" y="86">gmail</text>
+    <text x="88" y="296">gmail</text>
+    <text x="88" y="506">postgres</text>
   </g>
 
-  <g fill="#161618" stroke="#3a3936">
-    <rect x="110" y="60" width="700" height="86" rx="2"/>
-    <rect x="110" y="400" width="700" height="86" rx="2"/>
-  </g>
-  <rect x="110" y="230" width="700" height="86" rx="2" fill="#171512" stroke="#c2a878"/>
-
-  <g font-family="ui-monospace, monospace" font-size="17" letter-spacing="1.8" fill="#86837c">
-    <text x="138" y="113">GMAIL INBOX</text>
-    <text x="138" y="453">POSTGRES</text>
-  </g>
-  <text x="138" y="283" font-family="ui-monospace, monospace" font-size="17" letter-spacing="1.8" fill="#c2a878">PARSER + RULES</text>
-
-  <g font-family="ui-monospace, monospace" font-size="13" letter-spacing="1.2" fill="#6d6a63">
-    <text x="840" y="113">SIX BANK FORMATS</text>
-    <text x="840" y="283">AMOUNT · MERCHANT · DATE</text>
-    <text x="840" y="453">DEDUPE BY SIGNATURE</text>
+  <g fill="#171718" stroke="rgba(235,231,223,0.12)">
+    <rect x="88" y="104" width="560" height="56" rx="4"/>
+    <rect x="88" y="172" width="560" height="56" rx="4"/>
+    <rect x="88" y="240" width="560" height="56" rx="4"/>
+    <rect x="88" y="516" width="560" height="56" rx="4"/>
+    <rect x="88" y="584" width="560" height="56" rx="4"/>
   </g>
 
-  <rect x="470" y="580" width="260" height="340" rx="22" fill="#141416" stroke="#3a3936"/>
-  <rect x="570" y="596" width="60" height="4" rx="2" fill="#2a2a2c"/>
-
-  <g fill="none" stroke-width="14">
-    <circle cx="600" cy="700" r="48" stroke="#242427"/>
-    <circle cx="600" cy="700" r="48" stroke="#c2a878" stroke-dasharray="181 121" transform="rotate(-90 600 700)"/>
+  <g fill="#1c1913" stroke="rgba(224,176,98,0.55)">
+    <rect x="88" y="314" width="560" height="56" rx="4"/>
+  </g>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="12" fill="#e0b062">
+    <text x="108" y="346">parser · six formats</text>
+    <text x="628" y="346" text-anchor="end">SGD 12.40</text>
   </g>
 
-  <g fill="#242427">
-    <rect x="540" y="790" width="120" height="9" rx="4.5"/>
-    <rect x="540" y="811" width="92" height="9" rx="4.5"/>
-    <rect x="540" y="832" width="106" height="9" rx="4.5"/>
-    <rect x="540" y="853" width="74" height="9" rx="4.5"/>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11" fill="#7d7871">
+    <text x="108" y="138">DBS · card ending 4821 · S$12.40</text>
+    <text x="108" y="206">OCBC · you spent $18.90 at Toast Box</text>
+    <text x="108" y="274">GXS · debit alert, 24.00 MYR converted</text>
+    <text x="108" y="550">txn · amount, merchant, date, fx</text>
+    <text x="108" y="618">rules · merchant → category</text>
   </g>
-  <rect x="540" y="790" width="120" height="9" rx="4.5" fill="#c2a878" opacity="0.5"/>
-  <rect x="540" y="811" width="92" height="9" rx="4.5" fill="#c2a878" opacity="0.3"/>
 
-  <text x="540" y="893" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.4" fill="#4a4945">AUG 2026</text>
+  <path d="M368 370V414H420" fill="none" stroke="rgba(235,231,223,0.22)"/>
+  <path d="M368 640V662H420" fill="none" stroke="rgba(235,231,223,0.22)"/>
+  <path d="M660 342H748" fill="none" stroke="rgba(224,176,98,0.5)" stroke-dasharray="3 3"/>
+
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11" fill="#4a4640">
+    <text x="420" y="446">dedupe by signature</text>
+    <text x="420" y="694">word boundaries · uncategorised stays so</text>
+  </g>
+
+  <g>
+    <rect x="760" y="404" width="300" height="540" rx="32" fill="#141416" stroke="rgba(235,231,223,0.18)"/>
+    <rect x="852" y="422" width="116" height="6" rx="3" fill="#2b2926"/>
+    <rect x="780" y="446" width="260" height="476" rx="8" fill="#0e0e10"/>
+
+    <text x="800" y="478" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11" fill="#5f5b55">march 2026</text>
+    <text x="800" y="508" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="22" fill="#ebe7df">S$ 1,284.60</text>
+    <text x="800" y="528" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" fill="#5f5b55">spent · S$ 640.10 under budget</text>
+
+    <circle cx="910" cy="600" r="58" fill="none" stroke="#26241f" stroke-width="14"/>
+    <circle cx="910" cy="600" r="58" fill="none" stroke="#a8a29a" stroke-width="14" stroke-dasharray="52 313" stroke-dashoffset="0" transform="rotate(-90 910 600)"/>
+    <circle cx="910" cy="600" r="58" fill="none" stroke="#6d6862" stroke-width="14" stroke-dasharray="66 313" stroke-dashoffset="-52" transform="rotate(-90 910 600)"/>
+    <circle cx="910" cy="600" r="58" fill="none" stroke="#e0b062" stroke-width="14" stroke-dasharray="88 313" stroke-dashoffset="-118" transform="rotate(-90 910 600)" stroke-linecap="butt"/>
+    <circle cx="910" cy="600" r="58" fill="none" stroke="#3f3b35" stroke-width="14" stroke-dasharray="48 313" stroke-dashoffset="-206" transform="rotate(-90 910 600)"/>
+
+    <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" fill="#7d7871">
+      <text x="800" y="704">transport   —</text>
+      <text x="1020" y="704" text-anchor="end" fill="#ebe7df">112.40</text>
+      <text x="800" y="728">food        —</text>
+      <text x="1020" y="728" text-anchor="end" fill="#ebe7df">318.65</text>
+      <text x="800" y="752">groceries   —</text>
+      <text x="1020" y="752" text-anchor="end" fill="#ebe7df">402.10</text>
+      <text x="800" y="776">parcels     —</text>
+      <text x="1020" y="776" text-anchor="end" fill="#ebe7df">61.90</text>
+    </g>
+
+    <rect x="800" y="800" width="220" height="1" fill="rgba(235,231,223,0.09)"/>
+    <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" fill="#5f5b55">
+      <text x="800" y="822">2 parcels in transit</text>
+    </g>
+    <rect x="1050" y="822" width="44" height="4" rx="2" fill="#2b2926"/>
+    <rect x="800" y="892" width="96" height="4" rx="2" fill="#26241f"/>
+  </g>
 </svg>

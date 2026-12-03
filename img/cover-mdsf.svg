@@ -1,31 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Abstract diagram of recovered files on a mobile device">
-  <rect width="1200" height="675" fill="#101012"/>
-  <rect x="330" y="70" width="300" height="535" rx="26" fill="#141416" stroke="#2a2a2c"/>
-  <rect x="352" y="104" width="256" height="467" rx="4" fill="#0e0e10" stroke="#1e1e20"/>
-  <rect x="430" y="84" width="100" height="8" rx="4" fill="#2a2a2c"/>
-  <g fill="#1c1c1e">
-    <rect x="374" y="128" width="100" height="72" rx="2"/>
-    <rect x="486" y="128" width="100" height="72" rx="2"/>
-    <rect x="374" y="212" width="100" height="72" rx="2"/>
-    <rect x="486" y="212" width="100" height="72" rx="2"/>
-    <rect x="374" y="296" width="100" height="72" rx="2"/>
-    <rect x="486" y="296" width="100" height="72" rx="2"/>
-    <rect x="374" y="380" width="100" height="72" rx="2"/>
-    <rect x="486" y="380" width="100" height="72" rx="2"/>
-    <rect x="374" y="464" width="100" height="72" rx="2"/>
-    <rect x="486" y="464" width="100" height="72" rx="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" role="img" aria-label="Three files recovered from a hidden directory on the device, each with its JPEG header, modification time and hash, then the APK and exhibit notes">
+  <rect width="800" height="340" fill="#0d0d0e"/>
+
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" fill="#5f5b55">
+    <text x="24" y="26">/sdcard/DCIM/.thumbnails/</text>
+    <text x="776" y="26" text-anchor="end">logical · ADB</text>
   </g>
-  <g fill="#171512" stroke="#c2a878">
-    <rect x="374" y="212" width="100" height="72" rx="2"/>
-    <rect x="486" y="380" width="100" height="72" rx="2"/>
+  <path d="M24 38H776" stroke="rgba(235,231,223,0.10)"/>
+
+  <g fill="#171718" stroke="rgba(235,231,223,0.13)">
+    <rect x="24" y="50" width="752" height="68" rx="4"/>
+    <rect x="24" y="130" width="752" height="68" rx="4"/>
+    <rect x="24" y="210" width="752" height="68" rx="4"/>
   </g>
-  <g stroke="#c2a878" stroke-width="1.4" fill="none" opacity="0.9">
-    <path d="M690 300 L830 300"/>
-    <circle cx="880" cy="300" r="52"/>
-    <path d="M917 337 L962 382"/>
+
+  <g fill="none" stroke="#8f8a83" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 76a2 2 0 0 1 2-2h8l3 4h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H42a2 2 0 0 1-2-2z"/>
+    <path d="M40 156a2 2 0 0 1 2-2h8l3 4h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H42a2 2 0 0 1-2-2z"/>
+    <path d="M40 236a2 2 0 0 1 2-2h8l3 4h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H42a2 2 0 0 1-2-2z"/>
   </g>
-  <g font-family="ui-monospace, monospace" font-size="13" letter-spacing="1.2" fill="#5f5d58">
-    <text x="700" y="420">FF D8 FF E0</text>
-    <text x="700" y="444">image/jpeg</text>
+
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11">
+    <text x="76" y="74" fill="#ebe7df">IMG_0417.jpg</text>
+    <text x="776" y="74" text-anchor="end" fill="#5f5b55">1.8 MB</text>
+    <text x="76" y="90" fill="#7d7871">ff d8 ff e0 00 10 4a 46 49 46</text>
+    <text x="776" y="90" text-anchor="end" fill="#5f5b55">2026-04-11 02:14</text>
+    <text x="76" y="107" fill="#4a4640">sha1 8b1c · exif 4032 × 3024</text>
+
+    <text x="76" y="154" fill="#ebe7df">IMG_0418.jpg</text>
+    <text x="776" y="154" text-anchor="end" fill="#5f5b55">2.1 MB</text>
+    <text x="76" y="170" fill="#7d7871">ff d8 ff e0 00 10 4a 46 49 46</text>
+    <text x="776" y="170" text-anchor="end" fill="#5f5b55">2026-04-11 02:16</text>
+    <text x="76" y="187" fill="#4a4640">sha1 2f9a · exif 4032 × 3024</text>
+
+    <text x="76" y="234" fill="#ebe7df">IMG_0419.jpg</text>
+    <text x="776" y="234" text-anchor="end" fill="#5f5b55">1.6 MB</text>
+    <text x="76" y="250" fill="#7d7871">ff d8 ff e0 00 10 4a 46 49 46</text>
+    <text x="776" y="250" text-anchor="end" fill="#5f5b55">2026-04-11 02:19</text>
+    <text x="76" y="267" fill="#4a4640">sha1 c40e · exif 4032 × 3024</text>
+  </g>
+
+  <path d="M24 292H776" stroke="rgba(235,231,223,0.10)"/>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" fill="#5f5b55">
+    <text x="24" y="316">APK unpacked · package name not a calculator</text>
+    <text x="24" y="330">3 of 3 images match documents held in the case folder</text>
+    <text x="776" y="330" text-anchor="end" fill="#e0b062">exhibit</text>
   </g>
 </svg>

@@ -1,28 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Abstract diagram of a monitored three-host lab network">
-  <rect width="1200" height="675" fill="#101012"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" role="img" aria-label="Four SIEM alerts in the dashboards view, the top one open showing its detection rule and the raw event behind it">
+  <rect width="800" height="340" fill="#0d0d0e"/>
 
-  <g stroke="#454440" stroke-width="1" fill="none">
-    <path d="M410 459 L440 340"/>
-    <path d="M790 459 L760 340"/>
-    <path d="M950 228 L950 430"/>
+  <rect x="20" y="14" width="346" height="44" rx="4" fill="#171718" stroke="rgba(235,231,223,0.09)"/>
+  <circle cx="38" cy="36" r="3" fill="#e0b062"/>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#ebe7df"><text x="52" y="33">10 · Outbound transfer to rare ASN</text></g>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#7d7871"><text x="52" y="48">rule 07 · 14:32:08</text></g>
+
+  <rect x="20" y="66" width="346" height="44" rx="4" fill="#151516" stroke="rgba(235,231,223,0.06)"/>
+  <circle cx="38" cy="88" r="3" fill="#e0b062"/>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#c9c4bc"><text x="52" y="85">09 · SQL error burst from checkout</text></g>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#5f5b55"><text x="52" y="100">rule 05 · 14:28:51</text></g>
+
+  <rect x="20" y="118" width="346" height="44" rx="4" fill="#151516" stroke="rgba(235,231,223,0.06)"/>
+  <circle cx="38" cy="140" r="3" fill="#e0b062"/>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#c9c4bc"><text x="52" y="137">08 · Logins from a new country</text></g>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#5f5b55"><text x="52" y="152">rule 02 · 14:21:40</text></g>
+
+  <rect x="20" y="170" width="346" height="44" rx="4" fill="#151516" stroke="rgba(235,231,223,0.06)"/>
+  <circle cx="38" cy="192" r="3" fill="#e0b062"/>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#c9c4bc"><text x="52" y="189">07 · Port scan against storefront</text></g>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#5f5b55"><text x="52" y="204">rule 01 · 14:12:03</text></g>
+
+  <rect x="20" y="222" width="346" height="44" rx="4" fill="#151516" stroke="rgba(235,231,223,0.06)"/>
+  <circle cx="38" cy="244" r="3" fill="#e0b062"/>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#c9c4bc"><text x="52" y="241">06 · Audit log cleared by non-admin</text></g>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#5f5b55"><text x="52" y="256">rule 09 · 13:58:12</text></g>
+
+  <rect x="20" y="274" width="346" height="44" rx="4" fill="#151516" stroke="rgba(235,231,223,0.06)"/>
+  <circle cx="38" cy="296" r="3" fill="#e0b062"/>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10.5" fill="#c9c4bc"><text x="52" y="293">05 · Snort sig 2002 matched on DMZ</text></g>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#5f5b55"><text x="52" y="308">rule 03 · 13:44:57</text></g>
+
+  <rect x="392" y="14" width="388" height="304" rx="4" fill="#0d0d0e" stroke="rgba(235,231,223,0.13)"/>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5">
+    <text x="410" y="36" fill="#5f5b55">src.ip</text>
+    <text x="762" y="36" text-anchor="end" fill="#7d7871">185.44.21.9</text>
+    <text x="410" y="60" fill="#5f5b55">dest.ip</text>
+    <text x="762" y="60" text-anchor="end" fill="#7d7871">10.0.2.41</text>
+    <text x="410" y="84" fill="#5f5b55">bytes.out</text>
+    <text x="762" y="84" text-anchor="end" fill="#7d7871">41,882,301</text>
+    <text x="410" y="108" fill="#5f5b55">asn</text>
+    <text x="762" y="108" text-anchor="end" fill="#7d7871">AS47764</text>
+    <text x="410" y="132" fill="#5f5b55">seen before</text>
+    <text x="762" y="132" text-anchor="end" fill="#e0b062">no</text>
+    <text x="410" y="156" fill="#5f5b55">hour</text>
+    <text x="762" y="156" text-anchor="end" fill="#7d7871">14:32</text>
   </g>
-  <path d="M250 228 L250 430" stroke="#4a4945" stroke-width="1" stroke-dasharray="4 6" fill="none"/>
-
-  <g fill="#161618" stroke="#3a3936">
-    <rect x="90" y="170" width="320" height="58" rx="2"/>
-    <rect x="90" y="430" width="320" height="58" rx="2"/>
-    <rect x="790" y="170" width="320" height="58" rx="2"/>
-    <rect x="790" y="430" width="320" height="58" rx="2"/>
+  <path d="M410 172H762" stroke="rgba(235,231,223,0.07)"/>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#8f8a83">
+    <text x="410" y="192">index=firewall sourcetype=paloalto:traffic</text>
+    <text x="410" y="210">| where bytes_out &gt; 40000000</text>
+    <text x="410" y="228">| lookup asn_seen src_ip OUTPUT seen</text>
+    <text x="410" y="246">| where seen = 0</text>
+    <text x="410" y="264">| stats count by asn src_ip</text>
   </g>
-  <rect x="440" y="300" width="320" height="58" rx="2" fill="#171512" stroke="#c2a878"/>
-
-  <g font-family="ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#86837c">
-    <text x="112" y="206">KALI LINUX</text>
-    <text x="112" y="466">JUICE SHOP</text>
-    <text x="812" y="206">SNORT · IDS</text>
-    <text x="812" y="466">UNIVERSAL FORWARDER</text>
+  <path d="M410 278H762" stroke="rgba(235,231,223,0.07)"/>
+  <g font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#4a4640">
+    <text x="410" y="298">event 14:32:08 · 1 result · firewalled</text>
   </g>
-  <text x="462" y="336" font-family="ui-monospace, monospace" font-size="15" letter-spacing="1.5" fill="#c2a878">SPLUNK ENTERPRISE</text>
-
-  <text x="262" y="336" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.5" fill="#5f5d58">12 ATTACKS</text>
 </svg>
